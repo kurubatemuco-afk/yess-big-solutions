@@ -1,0 +1,10 @@
+# Solo se publica lo que la pagina usa
+*
+!.gitignore
+!.nojekyll
+!index.html
+!fotos/
+fotos/*
+!fotos/yessa-hero.jpg
+!fotos/yessa-blazer-rayas.jpg
+!fotos/yessa-bandera-rd.webp
